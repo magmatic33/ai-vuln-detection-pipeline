@@ -1,0 +1,37 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111F"/>
+      <stop offset="1" stop-color="#031018"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="170" y1="168" x2="1078" y2="495" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#53F2B2"/>
+      <stop offset="0.5" stop-color="#1FE0FF"/>
+      <stop offset="1" stop-color="#A5FF78"/>
+    </linearGradient>
+    <filter id="blur" x="0" y="0" width="1280" height="640" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity="0.7">
+    <ellipse cx="220" cy="134" rx="220" ry="96" fill="#0EF0A8"/>
+    <ellipse cx="1054" cy="508" rx="262" ry="124" fill="#00C4FF"/>
+  </g>
+  <rect x="90" y="88" width="1100" height="464" rx="26" fill="#09131D" stroke="#173243"/>
+  <text x="134" y="212" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700">AI Vuln Detection Pipeline</text>
+  <text x="136" y="276" fill="url(#accent)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="28" font-weight="700">AST chunking • LLM-style reasoning • JSON findings</text>
+  <text x="136" y="356" fill="#C8D8E2" font-family="Arial, Helvetica, sans-serif" font-size="30">Minimal Python research prototype for spotting likely security issues in source code.</text>
+  <g opacity="0.88">
+    <rect x="136" y="414" width="382" height="52" rx="12" fill="#0B1823" stroke="#2CDCB0"/>
+    <text x="162" y="448" fill="#8DF7DB" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22">python scan.py ./sample_code</text>
+  </g>
+  <g opacity="0.88">
+    <rect x="738" y="184" width="322" height="210" rx="16" fill="#0A1621" stroke="#2CDCB0"/>
+    <text x="762" y="224" fill="#D8E7EF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16">run_query      [high]</text>
+    <text x="762" y="256" fill="#FF8A8A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15">Possible SQL injection</text>
+    <text x="762" y="304" fill="#D8E7EF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16">run_command    [high]</text>
+    <text x="762" y="336" fill="#FF8A8A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15">Command injection risk</text>
+    <text x="762" y="384" fill="#D8E7EF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16">load_payload   [medium]</text>
+  </g>
+</svg>

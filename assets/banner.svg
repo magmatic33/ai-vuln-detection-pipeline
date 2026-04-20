@@ -1,0 +1,72 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111F"/>
+      <stop offset="0.5" stop-color="#0C1E2E"/>
+      <stop offset="1" stop-color="#030A12"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="229" y1="109" x2="1051" y2="536" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#53F2B2"/>
+      <stop offset="0.48" stop-color="#1FE0FF"/>
+      <stop offset="1" stop-color="#7AF7C2"/>
+    </linearGradient>
+    <linearGradient id="line" x1="128" y1="320" x2="1152" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D3A36" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#57F7C4"/>
+      <stop offset="1" stop-color="#0D3A36" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="0" y="0" width="1280" height="640" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#1A3442" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)" opacity="0.55"/>
+
+  <g opacity="0.75" filter="url(#soft)">
+    <ellipse cx="240" cy="120" rx="180" ry="90" fill="#0EF0A8"/>
+    <ellipse cx="1015" cy="520" rx="220" ry="110" fill="#00D1FF"/>
+    <ellipse cx="820" cy="120" rx="160" ry="70" fill="#1BEA9F"/>
+  </g>
+
+  <path d="M128 172H1152" stroke="url(#line)" stroke-width="2"/>
+  <path d="M128 468H1152" stroke="url(#line)" stroke-width="2"/>
+
+  <g opacity="0.5">
+    <path d="M136 244H500" stroke="#1EDCB6" stroke-width="1"/>
+    <path d="M782 400H1144" stroke="#1EDCB6" stroke-width="1"/>
+    <path d="M872 204H1116" stroke="#27D7FB" stroke-width="1"/>
+    <path d="M166 430H444" stroke="#27D7FB" stroke-width="1"/>
+  </g>
+
+  <g opacity="0.9">
+    <rect x="154" y="208" width="16" height="16" fill="#53F2B2"/>
+    <rect x="1098" y="382" width="16" height="16" fill="#1FE0FF"/>
+    <rect x="1088" y="190" width="10" height="10" fill="#53F2B2"/>
+    <rect x="182" y="422" width="10" height="10" fill="#1FE0FF"/>
+  </g>
+
+  <g opacity="0.4">
+    <text x="146" y="138" fill="#67F5C8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18">AST → chunks → analysis → findings.json</text>
+    <text x="816" y="120" fill="#8CFBFF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16">research prototype // LLM-assisted code review</text>
+    <text x="902" y="548" fill="#67F5C8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18">python scan.py ./sample_code</text>
+  </g>
+
+  <text x="138" y="298" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="1.5">AI VULN DETECTION</text>
+  <text x="138" y="360" fill="url(#glow)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="48" font-weight="700">PIPELINE</text>
+  <text x="140" y="420" fill="#B7CCD7" font-family="Arial, Helvetica, sans-serif" font-size="24">Minimal Python scanner for AST-based chunking and LLM-style vulnerability review</text>
+
+  <g opacity="0.72">
+    <rect x="768" y="176" width="328" height="220" rx="16" fill="#091521" stroke="#2CDCB0" stroke-width="1.5"/>
+    <text x="792" y="214" fill="#8DF7DB" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16">$ scan.py ./sample_code</text>
+    <text x="792" y="254" fill="#DCEAF1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15">&gt; run_query</text>
+    <text x="792" y="282" fill="#FF8A8A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14">[high] Possible SQL injection</text>
+    <text x="792" y="314" fill="#DCEAF1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15">&gt; run_command</text>
+    <text x="792" y="342" fill="#FF8A8A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14">[high] Command injection risk</text>
+    <text x="792" y="374" fill="#DCEAF1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15">&gt; load_payload</text>
+    <text x="792" y="402" fill="#FFD76E" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14">[medium] Unsafe deserialization</text>
+  </g>
+</svg>
